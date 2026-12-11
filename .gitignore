@@ -1,0 +1,50 @@
+# Python / venv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Environment
+.env
+
+# Large binary data & generated outputs
+data/input_videos/*.mp4
+data/input_videos/*.avi
+data/input_videos/*.mov
+data/input_videos/*.mkv
+data/extracted_frames/*
+data/audio/*
+data/processed/*
+data/indexes/*
+outputs/annotated_videos/*
+outputs/previews/*
+outputs/reports/*
+outputs/heatmaps/*
+outputs/exports/*
+models/*.pt
+models/*.onnx
+
+# Keep directory placeholders
+!.gitkeep
+
+# Python virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Temporary files
+*.log
+.DS_Store
+
+# Large raw video files
+*.mp4
+*.avi
+*.mov
+*.mkv

@@ -1,0 +1,34 @@
+# Core scientific & data processing
+numpy>=1.26.0,<2.3.0
+pandas>=2.1.0
+scipy>=1.11.0
+pillow>=10.0.0
+
+# Video & Computer Vision
+opencv-python-headless>=4.9.0
+matplotlib>=3.8.0
+plotly>=5.18.0
+
+# Dashboard & Application
+streamlit>=1.35.0
+python-dotenv>=1.0.0
+reportlab>=4.1.0
+
+# Deep Learning & Object Detection / Tracking (install CPU torch wheels first)
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+torch>=2.2.0
+torchvision>=0.17.0
+ultralytics>=8.2.0
+lap>=0.5.12
+
+# Audio Intelligence (Optional / CPU-compatible)
+librosa>=0.10.2
+soundfile>=0.12.1
+faster-whisper>=1.0.0
+
+# Multimodal Image-Text Search (Optional / CPU-compatible)
+transformers>=4.40.0
+faiss-cpu>=1.8.0
+
+# Testing
+pytest>=8.0.0
